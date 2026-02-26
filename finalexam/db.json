@@ -1,0 +1,29 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Chocolate Cake",
+      "ingredients": "Flour, sugar, cocoa powder, eggs, butter",
+      "category": "Dessert",
+      "dietary": "Vegetarian",
+      "createdAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Grilled Chicken Salad",
+      "ingredients": "Chicken, lettuce, tomatoes, cucumber, olive oil",
+      "category": "Main Course",
+      "dietary": "High Protein",
+      "createdAt": "2026-02-05T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Vegan Buddha Bowl",
+      "ingredients": "Quinoa, chickpeas, roasted veggies, tahini sauce",
+      "category": "Lunch",
+      "dietary": "Vegan",
+      "createdAt": "2026-02-10T08:15:00.000Z"
+    }
+  ]
+}
+
